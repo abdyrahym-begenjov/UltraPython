@@ -156,6 +156,20 @@ UltraPython is a simple and helpful Python library. It helps you work with diffe
   * Support the current date and time and prescribing any dates and times for calculation with other dates and times.
   * Includes a lot of functionality, including internal functions Relative_DateTime, make_date, make_time, work_timezone1 and work_timezone2.
 
+### `convert_units(num, value1=None, value2=None, auto=False, round_value=None)`
+* **Description:** Converts from one unit of measurement to another.
+* * **Capabilities:**
+  * Supports Russian and English.
+  * Supports rounding to n and automatic recognition of the original unit of measurement in the text version of the num parameter.
+  * Smart checking for correct unit relationships.
+  * Conversion from US to international units of measurement and vice versa.
+
+### `freecopy(obj, memo=None)`
+* **Description:** Performs deep copying of elements and data structures.
+* **Capabilities:**
+  * Supports all known data structures.
+  * * No recursion errors.
+
 ## Русский
 ## UltraPython: утилиты файлов, баз данных и математики 🐍
 
@@ -317,3 +331,17 @@ UltraPython — это простая и полезная библиотека �
   * Поддерживает русский и английский языки.
   * Поддержка текущих даты и времени и прописывание любых дат и времён для расчёта с остальными датами и временами.
   * Включает множество функционалов, в том числе внутренние функции relative_datetime, make_date, make_time, work_timezone1 иwork_timezone2.
+
+### `convert_units(num, value1=None, value2=None, auto=False, round_value=None)`
+* **Описание:** Конвертирует из одной единицы измерения в другую.
+* **Возможности:**
+  * Поддерживает русский и английский языки.
+  * Поддержка округления до n числа и автоматическим распознаванием исходной единицы измерения в текстовом варианте параметра num.
+  * Умная проверка на правильность соотношении единиц измерений.
+  * Преобразование из американской единицы измерений в международный и наоборот.
+
+### `freecopy(obj, memo=None)`
+ * **Описание:** Выполняет глубокое копирование элементов и структур данных.
+* **Возможности:**
+  * Поддержка всех известных структур данных.
+  * Отсутствие ошибок из-за рекурсии.
